@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request item | Bahir</title>
+<link rel="icon" href="images/logo/Bahir.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="request">
+<main>
+<h1>Request an item</h1>
+<p>Paste a link from Amazon, eBay or another overseas store. We confirm the price in birr before you pay.</p>
+<form id="req">
+<label>Item link<input name="url" type="url" required placeholder="https://www.amazon.com/..."></label>
+<label>Item name<input name="name" required></label>
+<label>Size, color or other notes<textarea name="notes"></textarea></label>
+<button>Continue to checkout</button>
+</form>
+</main>
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+<script src="js/request.js"></script>
+</body>
+</html>
